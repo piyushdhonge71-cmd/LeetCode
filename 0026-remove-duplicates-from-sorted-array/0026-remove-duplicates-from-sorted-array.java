@@ -1,18 +1,12 @@
 class Solution {
     public int removeDuplicates(int[] nums) {
-        int i=0;
-        for(int j=1; j<nums.length; j++){
-            if(nums[i] != nums[j]){
-                i = i+1;
-                swap(nums, i, j);
+        int s = 0;
+        for(int i=0; i<nums.length; i++){
+            if(nums[s] != nums[i]){
+                s++;
+                nums[s] = nums[i];
             }
         }
-        return i+1;
-        
-    }
-    public static void swap(int[] nums, int a, int b){
-        int temp = nums[a];
-        nums[a] = nums[b];
-        nums[b] = temp;
+        return s+1;
     }
 }
