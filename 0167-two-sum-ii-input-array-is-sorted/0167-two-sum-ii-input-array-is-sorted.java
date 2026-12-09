@@ -6,14 +6,15 @@ class Solution {
 
         while(s < e){
             sum = numbers[s] + numbers[e];
-            if(sum == target){
-                return new int[]{s+1,e+1};
-            }
-            else if(sum < target){
+            
+            if(sum < target){
                 s++;
             }
-            else{
+            else if(sum > target){
                 e--;
+            }
+            else{
+                return new int[]{s+1,e+1};
             }
         }
         return new int[]{-1,-1};
