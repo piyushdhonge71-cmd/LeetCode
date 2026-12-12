@@ -1,21 +1,24 @@
 class Solution {
     public int searchInsert(int[] nums, int target) {
-        int start = 0;
-        int end = nums.length - 1;
-        while(start <= end){
-            int mid = start + (end - start)/2;
-            if(nums[mid] == target){
-                return mid;
+
+        int s = 0;
+        int e =nums.length-1;
+
+        while(s <= e){
+            int m = s + (e-s)/2; 
+
+            if(nums[m] == target){
+                return m;
             }
-            else if(nums[mid] > target){
-                end = mid - 1;
+            else if(target < nums[m]){
+                e = m - 1;
             }
-            else{
-                start = mid + 1;
+            else {
+                s = m + 1;
             }
+
             
         }
-        return start;
-        
+        return s;
     }
 }
