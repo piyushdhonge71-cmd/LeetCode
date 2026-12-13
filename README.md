@@ -57,6 +57,7 @@ My LeetCode Solutions
 | [0219-contains-duplicate-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [0350-intersection-of-two-arrays-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
@@ -79,6 +80,7 @@ My LeetCode Solutions
 | [0128-longest-consecutive-sequence](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0242-valid-anagram/) | Easy |
+| [0350-intersection-of-two-arrays-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -88,6 +90,7 @@ My LeetCode Solutions
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0350-intersection-of-two-arrays-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0704-binary-search](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Math
@@ -114,6 +117,7 @@ My LeetCode Solutions
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0344-reverse-string/) | Easy |
+| [0350-intersection-of-two-arrays-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -157,6 +161,7 @@ My LeetCode Solutions
 | [0056-merge-intervals](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0056-merge-intervals/) | Medium |
 | [0164-maximum-gap](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0164-maximum-gap/) | Medium |
 | [0242-valid-anagram](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0242-valid-anagram/) | Easy |
+| [0350-intersection-of-two-arrays-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
