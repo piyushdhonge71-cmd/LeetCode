@@ -46,6 +46,7 @@ My LeetCode Solutions
 | [0042-trapping-rain-water](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0056-merge-intervals/) | Medium |
+| [0066-plus-one](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
@@ -103,6 +104,7 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0009-palindrome-number/) | Easy |
+| [0066-plus-one](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [2235-add-two-integers](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2469-convert-the-temperature/) | Easy |
 ## Linked List
