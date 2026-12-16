@@ -51,6 +51,7 @@ My LeetCode Solutions
 | [0074-search-a-2d-matrix](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
+| [0088-merge-sorted-array](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0136-single-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0136-single-number/) | Easy |
@@ -123,6 +124,7 @@ My LeetCode Solutions
 | [0027-remove-element](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0283-move-zeroes/) | Easy |
@@ -171,6 +173,7 @@ My LeetCode Solutions
 | [0016-3sum-closest](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [0056-merge-intervals](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0164-maximum-gap](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0164-maximum-gap/) | Medium |
 | [0242-valid-anagram](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0242-valid-anagram/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
