@@ -102,6 +102,7 @@ My LeetCode Solutions
 | [0033-search-in-rotated-sorted-array](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -120,6 +121,7 @@ My LeetCode Solutions
 | [0007-reverse-integer](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0066-plus-one](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0066-plus-one/) | Easy |
+| [0069-sqrtx](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0202-happy-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0202-happy-number/) | Easy |
 | [2235-add-two-integers](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2469-convert-the-temperature/) | Easy |
@@ -286,4 +288,8 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0374-guess-number-higher-or-lower/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
