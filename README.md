@@ -60,6 +60,7 @@ My LeetCode Solutions
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0200-number-of-islands](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0217-contains-duplicate](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0283-move-zeroes/) | Easy |
@@ -86,6 +87,7 @@ My LeetCode Solutions
 | [0003-longest-substring-without-repeating-characters](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0217-contains-duplicate](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0242-valid-anagram/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -178,6 +180,7 @@ My LeetCode Solutions
 | [0075-sort-colors](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0164-maximum-gap](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0164-maximum-gap/) | Medium |
+| [0217-contains-duplicate](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0242-valid-anagram/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0414-third-maximum-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0414-third-maximum-number/) | Easy |
