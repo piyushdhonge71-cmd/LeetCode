@@ -72,6 +72,7 @@ My LeetCode Solutions
 | [0643-maximum-average-subarray-i](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
+| [0739-daily-temperatures](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [0994-rotting-oranges](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -277,10 +278,12 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0739-daily-temperatures](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0739-daily-temperatures](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
