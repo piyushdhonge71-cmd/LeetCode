@@ -71,6 +71,7 @@ My LeetCode Solutions
 | [0414-third-maximum-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0414-third-maximum-number/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0622-design-circular-queue](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
+| [0641-design-circular-deque](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
@@ -138,6 +139,7 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0092-reverse-linked-list-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0622-design-circular-queue](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
+| [0641-design-circular-deque](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -323,6 +325,7 @@ My LeetCode Solutions
 | [0225-implement-stack-using-queues](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0622-design-circular-queue](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
+| [0641-design-circular-deque](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0901-online-stock-span](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0901-online-stock-span/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Data Stream
@@ -336,5 +339,6 @@ My LeetCode Solutions
 | [0225-implement-stack-using-queues](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0622-design-circular-queue](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
+| [0641-design-circular-deque](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 <!---LeetCode Topics End-->
