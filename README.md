@@ -103,6 +103,7 @@ My LeetCode Solutions
 | [0349-intersection-of-two-arrays](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0383-ransom-note](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [2351-first-letter-to-appear-twice](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Binary Search
@@ -175,6 +176,7 @@ My LeetCode Solutions
 | [0242-valid-anagram](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0383-ransom-note](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -308,6 +310,7 @@ My LeetCode Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
@@ -341,6 +344,7 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0622-design-circular-queue](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
