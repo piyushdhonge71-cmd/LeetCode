@@ -139,6 +139,7 @@ My LeetCode Solutions
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0092-reverse-linked-list-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0206-reverse-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0622-design-circular-queue](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
@@ -353,5 +354,6 @@ My LeetCode Solutions
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
