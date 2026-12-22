@@ -140,6 +140,7 @@ My LeetCode Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0092-reverse-linked-list-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0092-reverse-linked-list-ii/) | Medium |
+| [0206-reverse-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0622-design-circular-queue](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 ## Two Pointers
@@ -349,4 +350,8 @@ My LeetCode Solutions
 | [0641-design-circular-deque](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
