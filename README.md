@@ -132,6 +132,7 @@ My LeetCode Solutions
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0066-plus-one](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0066-plus-one/) | Easy |
@@ -143,6 +144,7 @@ My LeetCode Solutions
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0092-reverse-linked-list-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0092-reverse-linked-list-ii/) | Medium |
@@ -374,6 +376,7 @@ My LeetCode Solutions
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0143-reorder-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
