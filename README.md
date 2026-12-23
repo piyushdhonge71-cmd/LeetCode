@@ -141,6 +141,7 @@ My LeetCode Solutions
 | [0150-evaluate-reverse-polish-notation](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0202-happy-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0202-happy-number/) | Easy |
 | [0231-power-of-two](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0231-power-of-two/) | Easy |
+| [0326-power-of-three](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0326-power-of-three/) | Easy |
 | [0509-fibonacci-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2235-add-two-integers](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2235-add-two-integers/) | Easy |
@@ -393,6 +394,7 @@ My LeetCode Solutions
 | [0206-reverse-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0326-power-of-three](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0326-power-of-three/) | Easy |
 | [0509-fibonacci-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
