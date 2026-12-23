@@ -135,6 +135,7 @@ My LeetCode Solutions
 | [0002-add-two-numbers](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0009-palindrome-number/) | Easy |
+| [0050-powx-n](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
@@ -385,6 +386,7 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0050-powx-n](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0050-powx-n/) | Medium |
 | [0143-reorder-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
