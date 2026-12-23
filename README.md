@@ -140,6 +140,7 @@ My LeetCode Solutions
 | [0150-evaluate-reverse-polish-notation](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0202-happy-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0202-happy-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2235-add-two-integers](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2469-convert-the-temperature/) | Easy |
 ## Linked List
@@ -262,6 +263,7 @@ My LeetCode Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0136-single-number/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
