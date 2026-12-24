@@ -20,11 +20,8 @@ class Solution {
             }
             
         }
-        
-        StringBuilder sb = new StringBuilder();
-        for(int i=0; i<ch.length; i++){
-            sb.append(ch[i]);
-        }
-        return sb.toString();
+
+       
+        return new String(ch);
     }
 }
