@@ -15,6 +15,7 @@ My LeetCode Solutions
 | [0230-kth-smallest-element-in-a-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -252,6 +253,7 @@ My LeetCode Solutions
 | [0230-kth-smallest-element-in-a-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -259,6 +261,7 @@ My LeetCode Solutions
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -273,6 +276,7 @@ My LeetCode Solutions
 | [0230-kth-smallest-element-in-a-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
