@@ -8,6 +8,7 @@ My LeetCode Solutions
 | [0098-validate-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0110-balanced-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0112-path-sum/) | Easy |
 | [0200-number-of-islands](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0207-course-schedule/) | Medium |
@@ -248,6 +249,7 @@ My LeetCode Solutions
 | [0104-maximum-depth-of-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0110-balanced-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0112-path-sum/) | Easy |
 | [0226-invert-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
@@ -273,6 +275,7 @@ My LeetCode Solutions
 | [0104-maximum-depth-of-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0110-balanced-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0112-path-sum/) | Easy |
 | [0226-invert-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
