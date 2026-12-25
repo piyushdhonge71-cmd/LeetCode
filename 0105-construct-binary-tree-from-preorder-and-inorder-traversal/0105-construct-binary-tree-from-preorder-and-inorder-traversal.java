@@ -14,29 +14,31 @@
  * }
  */
 class Solution {
-    int preIdx = 0;
+    int preInd = 0;
     public TreeNode buildTree(int[] preorder, int[] inorder) {
-        
+
         return helper(preorder, inorder, 0, inorder.length-1);
     }
-    TreeNode helper(int[] preorder, int[] inorder, int left, int right){
+    public TreeNode helper(int[] preorder, int[] inorder, int left, int right){
         if(left > right){
             return null;
         }
-        TreeNode root = new TreeNode(preorder[preIdx]);
-        int inIdx = search(inorder, preorder[preIdx], left, right);
-        preIdx++;
-        
-        root.left = helper(preorder, inorder, left,inIdx-1);
-        root.right = helper(preorder, inorder, inIdx+1,right);
+
+        TreeNode root = new TreeNode(preorder[preInd]);
+
+        int inInd = search(inorder, preorder[preInd], left, right);
+        preInd++;
+
+        root.left = helper(preorder, inorder, left, inInd-1);
+        root.right = helper(preorder, inorder, inInd+1, right);
         return root;
     }
-    int search(int[] inorder, int val, int left, int right){
+    
+    public int search( int[] inorder, int key, int left, int right){
         for(int i=left; i<=right; i++){
-            if(inorder[i] == val){
+            if(key == inorder[i]){
                 return i;
             }
-           
         }
         return -1;
     }
