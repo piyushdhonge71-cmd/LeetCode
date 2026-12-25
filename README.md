@@ -17,6 +17,7 @@ My LeetCode Solutions
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -213,6 +214,7 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0055-jump-game](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0055-jump-game/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -257,6 +259,7 @@ My LeetCode Solutions
 | [0450-delete-node-in-a-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -266,6 +269,7 @@ My LeetCode Solutions
 | [0450-delete-node-in-a-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -283,6 +287,7 @@ My LeetCode Solutions
 | [0450-delete-node-in-a-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -315,6 +320,7 @@ My LeetCode Solutions
 | [0053-maximum-subarray](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
