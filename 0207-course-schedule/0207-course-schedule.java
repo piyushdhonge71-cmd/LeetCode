@@ -1,49 +1,42 @@
 class Solution {
     public boolean canFinish(int numCourses, int[][] prerequisites) {
 
-        boolean[] visited = new boolean[numCourses];
+        boolean[] vis = new boolean[numCourses];
         boolean[] recPath = new boolean[numCourses];
-
-        // Check every course
-        for (int i = 0; i < numCourses; i++) {
-
-            if (!visited[i]) {
-                if (isCycleDFS(i, visited, recPath, prerequisites)) {
+        for(int i=0; i<numCourses; i++){
+            if(!vis[i]){
+                if(isCyclic(i, vis, recPath, prerequisites)){
                     return false;
                 }
             }
         }
-
         return true;
     }
 
-    public boolean isCycleDFS(int src, boolean[] visited, boolean[] recPath, int[][] prerequisites) {
-
-        visited[src] = true;
+    public boolean isCyclic(int src, boolean[] vis, boolean[] recPath, int[][] prerequisites){
+        vis[src] = true;
         recPath[src] = true;
 
-        // Check all prerequisites
-        for (int i = 0; i < prerequisites.length; i++) {
 
-            int v = prerequisites[i][0];
+        for(int i=0; i<prerequisites.length; i++){
             int u = prerequisites[i][1];
-            
-            if (u == src) {        // Check edges starting from src
+            int v = prerequisites[i][0];
 
-                if (!visited[v]) {
-                    if (isCycleDFS(v, visited, recPath, prerequisites)) {
+            if(u == src){
+
+                if(!vis[v]){
+                    if(isCyclic(v, vis, recPath, prerequisites)){
                         return true;
                     }
                 }
-               
-                else if (recPath[v]) {           // Cycle detected
-                    return true; 
+                else{
+                    if(recPath[v]){
+                        return true;
+                    }
                 }
             }
         }
-        
-        recPath[src] = false;      // Remove from recursion path
-
+        recPath[src] = false;
         return false;
     }
 }
