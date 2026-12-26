@@ -15,6 +15,7 @@ My LeetCode Solutions
 | [0226-invert-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0684-redundant-connection](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1382-balance-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
@@ -29,6 +30,7 @@ My LeetCode Solutions
 | [0200-number-of-islands](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0226-invert-binary-tree/) | Easy |
+| [0684-redundant-connection](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -37,11 +39,13 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0200-number-of-islands/) | Medium |
+| [0684-redundant-connection](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0684-redundant-connection/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0207-course-schedule/) | Medium |
+| [0684-redundant-connection](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0684-redundant-connection/) | Medium |
 | [0997-find-the-town-judge](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Array
