@@ -1,21 +1,28 @@
 class Solution {
     public int[][] floodFill(int[][] image, int sr, int sc, int color) {
-       dfs(image, sr, sc, color, image.length-1, image[0].length-1, image[sr][sc]);
+
+        if(image[sr][sc] == color){
+            return image;
+        }
+        
+        modifiedImage(image, sr, sc, color, image[sr][sc]);
         return image;
     }
+    public void modifiedImage(int[][] image, int r, int c, int newColor, int orgColor){
 
-    public static void dfs(int[][] image, int sr, int sc, int color, int r, int c, int orgcolor){
-        if(sr < 0 || sr > r || sc < 0 || sc > c || image[sr][sc] == color || image[sr][sc] != orgcolor){
+        if(r < 0 || c < 0 || r  >= image.length || c >= image[0].length){
             return;
         }
 
-        if(image[sr][sc] == orgcolor){
-            image[sr][sc] = color;
+        if(image[r][c] != orgColor){
+            return;
         }
-        dfs(image, sr-1, sc, color, r, c, orgcolor);
-        dfs(image, sr+1, sc, color, r, c, orgcolor);
-        dfs(image, sr, sc-1, color, r, c, orgcolor);
-        dfs(image, sr, sc+1, color, r, c, orgcolor);
 
+        image[r][c] = newColor;
+
+        modifiedImage(image, r-1, c, newColor, orgColor);
+        modifiedImage(image, r, c+1, newColor, orgColor);
+        modifiedImage(image, r+1, c, newColor, orgColor);
+        modifiedImage(image, r, c-1, newColor, orgColor);
     }
 }
