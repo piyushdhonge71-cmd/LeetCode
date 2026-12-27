@@ -18,6 +18,7 @@ My LeetCode Solutions
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0684-redundant-connection](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
+| [0785-is-graph-bipartite](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1382-balance-a-binary-search-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -34,6 +35,7 @@ My LeetCode Solutions
 | [0226-invert-binary-tree](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0684-redundant-connection](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
+| [0785-is-graph-bipartite](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0994-rotting-oranges](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Union-Find
@@ -42,6 +44,7 @@ My LeetCode Solutions
 | [0128-longest-consecutive-sequence](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0684-redundant-connection](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0684-redundant-connection/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -49,6 +52,7 @@ My LeetCode Solutions
 | [0207-course-schedule](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0684-redundant-connection/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0997-find-the-town-judge](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Array
@@ -501,4 +505,12 @@ My LeetCode Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0014-longest-common-prefix/) | Easy |
+## Graph Coloring
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
+## Bipartite Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 <!---LeetCode Topics End-->
