@@ -49,6 +49,7 @@ My LeetCode Solutions
 | [0200-number-of-islands](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0684-redundant-connection](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -60,6 +61,7 @@ My LeetCode Solutions
 | [0785-is-graph-bipartite](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0997-find-the-town-judge](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0997-find-the-town-judge/) | Easy |
+| [1584-min-cost-to-connect-all-points](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -113,6 +115,7 @@ My LeetCode Solutions
 | [0994-rotting-oranges](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 | [0997-find-the-town-judge](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
@@ -534,4 +537,20 @@ My LeetCode Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0743-network-delay-time/) | Medium |
+## Minimum Spanning Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Prim's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Kruskal's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Borůvka's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 <!---LeetCode Topics End-->
