@@ -78,6 +78,7 @@ My LeetCode Solutions
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0035-search-insert-position/) | Easy |
 | [0042-trapping-rain-water](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0049-group-anagrams](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0055-jump-game](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0055-jump-game/) | Medium |
@@ -135,6 +136,7 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0001-two-sum](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0049-group-anagrams](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0138-copy-list-with-random-pointer/) | Medium |
@@ -250,6 +252,7 @@ My LeetCode Solutions
 | [0020-valid-parentheses](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0049-group-anagrams](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0079-word-search](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0079-word-search/) | Medium |
 | [0125-valid-palindrome](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0125-valid-palindrome/) | Easy |
 | [0205-isomorphic-strings](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
@@ -320,6 +323,7 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0015-3sum](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0016-3sum-closest/) | Medium |
+| [0049-group-anagrams](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
