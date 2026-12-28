@@ -1,46 +1,19 @@
 class Solution {
     public List<List<String>> groupAnagrams(String[] strs) {
 
-        if(strs == null || strs.length == 0){
-            return new ArrayList<>();
-        }
-        
-        HashMap<String, List<String>> map = new HashMap<>();
+        HashMap<String,ArrayList<String>> map = new HashMap<>();
 
         for(String str : strs){
-            String strCode = stringCode(str);
+            char[] ch = str.toCharArray();
+            Arrays.sort(ch);
+            String key = new String(ch);
 
-            if(map.containsKey(strCode)){
-                map.get(strCode).add(str);
+            if(!map.containsKey(key)){
+                map.put(key, new ArrayList<>());
             }
-            else{
-                ArrayList<String> list = new ArrayList<>();
-                list.add(str);
-                map.put(strCode, list);
-            }
+
+            map.get(key).add(str);
         }
-        
         return new ArrayList<>(map.values());
-    }
-
-    public String stringCode(String str){
-        
-        int[] code = new int[26];
-
-        for(char ch : str.toCharArray()){
-            code[ch - 'a']++;
-        }
-
-        StringBuilder sb = new StringBuilder();
-
-        char ch = 'a';
-
-        for(int i : code){
-            sb.append(ch);
-            sb.append(i);
-            ch++;
-        }
-        
-        return sb.toString();
     }
 }
