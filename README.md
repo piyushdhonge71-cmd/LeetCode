@@ -261,6 +261,7 @@ My LeetCode Solutions
 | [0383-ransom-note](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0541-reverse-string-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0541-reverse-string-ii/) | Easy |
+| [1021-remove-outermost-parentheses](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -391,6 +392,7 @@ My LeetCode Solutions
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
+| [1021-remove-outermost-parentheses](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -421,6 +423,7 @@ My LeetCode Solutions
 | [0234-palindrome-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0739-daily-temperatures](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [0901-online-stock-span](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0901-online-stock-span/) | Medium |
+| [1021-remove-outermost-parentheses](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 ## Monotonic Stack
