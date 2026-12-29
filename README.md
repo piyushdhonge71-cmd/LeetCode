@@ -113,6 +113,7 @@ My LeetCode Solutions
 | [0641-design-circular-deque](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0704-binary-search/) | Easy |
+| [0705-design-hashset](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0705-design-hashset/) | Easy |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [0994-rotting-oranges](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
@@ -153,6 +154,7 @@ My LeetCode Solutions
 | [0383-ransom-note](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0705-design-hashset](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0705-design-hashset/) | Easy |
 | [0997-find-the-town-judge](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0997-find-the-town-judge/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Binary Search
@@ -209,6 +211,7 @@ My LeetCode Solutions
 | [0234-palindrome-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0622-design-circular-queue](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
+| [0705-design-hashset](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0705-design-hashset/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -465,6 +468,7 @@ My LeetCode Solutions
 | [0232-implement-queue-using-stacks](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0622-design-circular-queue](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0641-design-circular-deque/) | Medium |
+| [0705-design-hashset](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0705-design-hashset/) | Easy |
 | [0901-online-stock-span](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0901-online-stock-span/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Data Stream
@@ -566,4 +570,8 @@ My LeetCode Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0705-design-hashset](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0705-design-hashset/) | Easy |
 <!---LeetCode Topics End-->
