@@ -118,6 +118,7 @@ My LeetCode Solutions
 | [0706-design-hashmap](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 | [0733-flood-fill](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
+| [0746-min-cost-climbing-stairs](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0994-rotting-oranges](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 | [0997-find-the-town-judge](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -377,6 +378,7 @@ My LeetCode Solutions
 | [0055-jump-game](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0055-jump-game/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0509-fibonacci-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
+| [0746-min-cost-climbing-stairs](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
