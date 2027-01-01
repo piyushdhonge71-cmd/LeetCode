@@ -191,6 +191,7 @@ My LeetCode Solutions
 | [0050-powx-n](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0069-sqrtx/) | Easy |
+| [0070-climbing-stairs](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0202-happy-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0202-happy-number/) | Easy |
 | [0231-power-of-two](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0231-power-of-two/) | Easy |
@@ -378,6 +379,7 @@ My LeetCode Solutions
 | [0042-trapping-rain-water](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0055-jump-game/) | Medium |
+| [0070-climbing-stairs](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0070-climbing-stairs/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0213-house-robber-ii/) | Medium |
@@ -516,6 +518,7 @@ My LeetCode Solutions
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/piyushdhonge71-cmd/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
